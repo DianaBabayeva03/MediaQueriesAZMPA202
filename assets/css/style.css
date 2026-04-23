@@ -1,0 +1,128 @@
+/* 320px — 480px: Mobile devices
+481px — 768px: iPads, Tablets
+769px — 1024px: Small screens, laptops
+1025px — 1200px: Desktops, large screens
+1201px and more —  Extra large screens, TV */
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Jost";
+}
+
+main{
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+#latestNews{
+    margin: 20px 0;
+    width: 80%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 20px;
+}
+
+#latestNews .latestNewsText{
+    /* background-color: red; */
+}
+
+.latestNewsText h1{
+    font-size: 34px;
+    font-weight: 500;
+    color: rgb(41, 38, 33);
+}
+
+#latestNews .latestNewsCards{
+    width: 100%;
+    display: flex;
+    justify-content: space-between;
+}
+
+.latestNewsCards .card{
+    width: 30%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+.latestNewsCards .card .cardImg{
+    width: 100%;
+    height: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.latestNewsCards .card .cardImg img{
+    width: 100%;
+    height: 100%;
+}
+
+.latestNewsCards .card .cardText{
+    margin-top: 20px;
+    width: 100%;
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.cardText span{
+    font-size: 16px;
+    font-weight: 400;
+    color: 
+rgb(116, 112, 107);
+}
+
+.cardText h3{
+    color: black;
+    font-size: 22px;
+    font-weight: 600;
+    transition: 1s ease;
+}
+
+.cardText h3:hover{
+    color: 
+rgb(255, 32, 32);
+cursor: pointer;
+}
+
+.cardText p{
+    font-size: 16px;
+    font-weight: 400;
+    color: 
+rgb(116, 112, 107);
+}
+
+.cardText a{
+    color: black;
+}
+
+
+@media screen and (min-width:320px) and (max-width:480px) {
+    #latestNews .latestNewsCards{
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .latestNewsCards .card{
+        width: 100%;
+    }
+}
+
+@media screen and (min-width:481px) and (max-width:768px) {
+    #latestNews .latestNewsCards{
+        flex-wrap: wrap;
+    }
+
+    .latestNewsCards .card{
+       width: 43%;
+    }
+}
